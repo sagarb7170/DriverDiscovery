@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "353235984480",
+    "project_id": "driver-discovery",
+    "storage_bucket": "driver-discovery.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:353235984480:android:21ed84783c291f20272305",
+        "android_client_info": {
+          "package_name": "com.example.driverdiscovery"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyCm6XIkzAS1SUBaGuaDtDoxGNlp4tG-jWw"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}

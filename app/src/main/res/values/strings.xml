@@ -1,0 +1,20 @@
+<resources>
+    <string name="app_name">Driver Discovery</string>
+    <string name="login">Login</string>
+    <string name="signup">Sign Up</string>
+    <string name="email">Email</string>
+    <string name="password">Password</string>
+    <string name="name">Name</string>
+    <string name="phone">Phone Number</string>
+    <string name="online">Online</string>
+    <string name="offline">Offline</string>
+    <string name="accept">Accept</string>
+    <string name="reject">Reject</string>
+    <string name="profile">Profile</string>
+    <string name="logout">Logout</string>
+    <string name="save">Save</string>
+    <string name="back">Back</string>
+    <string name="upload_aadhaar">Upload Aadhaar</string>
+    <string name="upload_license">Upload License</string>
+    <string name="hourly_rate">Hourly Rate (₹)</string>
+</resources>

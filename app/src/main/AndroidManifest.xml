@@ -1,0 +1,75 @@
+<?xml version="1.0" encoding="utf-8"?>
+<manifest xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:tools="http://schemas.android.com/tools">
+
+    <uses-permission android:name="android.permission.INTERNET" />
+    <uses-permission android:name="android.permission.ACCESS_FINE_LOCATION" />
+    <uses-permission android:name="android.permission.ACCESS_COARSE_LOCATION" />
+    <uses-permission android:name="android.permission.READ_EXTERNAL_STORAGE" />
+    <!-- Call permission -->
+    <uses-permission android:name="android.permission.CALL_PHONE" />
+    <uses-feature android:name="android.hardware.telephony" android:required="false" />
+
+<!--    <uses-permission android:name="android.permission.CAMERA" />-->
+
+    <application
+        android:allowBackup="true"
+        android:dataExtractionRules="@xml/data_extraction_rules"
+        android:fullBackupContent="@xml/backup_rules"
+        android:icon="@mipmap/ic_launcher"
+        android:label="@string/app_name"
+        android:roundIcon="@mipmap/ic_launcher_round"
+        android:supportsRtl="true"
+        android:theme="@style/Theme.DriverDiscovery"
+        tools:targetApi="31">
+
+        <service
+            android:name=".LocationTrackingService"
+            android:enabled="true"
+            android:exported="false"
+            android:foregroundServiceType="location" />
+
+        <meta-data
+            android:name="com.google.android.geo.API_KEY"
+            android:value="AIzaSyCMBxaD0rmexoITJejm4oSgnKpWzz_pIDk" />
+
+        <activity android:name=".DriverSignupActivity"/>
+
+        <activity android:name=".DriverDashboardActivity"/>
+
+        <activity android:name=".DriverProfileActivity"/>
+
+        <!-- User Module Activities -->
+        <activity android:name=".DriverMainActivity"/>
+
+        <activity android:name=".UserMainActivity"/>
+
+        <activity android:name=".UserSignupActivity"/>
+
+        <activity android:name=".UserDashboardActivity" />
+        <activity android:name=".TrackDriverActivity" />
+
+        <!-- Admin Module Activities -->
+        <activity android:name=".AdminLoginActivity" />
+
+        <activity android:name=".AdminDashboardActivity" />
+
+        <activity
+            android:name=".DriverVerificationPendingActivity"
+            android:exported="false" />
+        <activity
+            android:name=".DriverVerificationRejectedActivity"
+            android:exported="false" />
+
+        <activity
+            android:name=".MainActivity"
+            android:exported="true">
+            <intent-filter>
+                <action android:name="android.intent.action.MAIN" />
+
+                <category android:name="android.intent.category.LAUNCHER" />
+            </intent-filter>
+        </activity>
+    </application>
+
+</manifest>
